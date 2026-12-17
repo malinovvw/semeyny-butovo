@@ -1,0 +1,25 @@
+{
+  "verified": "2026-12-17",
+  "source": "https://yandex.ru/maps/org/semeyny/146110929143/",
+  "name": "Семейный",
+  "address": "Москва, бул. Дмитрия Донского, 8, корп. 1",
+  "phone": "+7 (926) 176-70-00",
+  "hours": "Ежедневно 09:00–21:00",
+  "confirmedFeatures": [
+    "Парикмахерская",
+    "Маникюр",
+    "Педикюр"
+  ],
+  "photos": [
+    {
+      "file": "photo-1.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/13444254/2a000001906df5301cbd123163441e736e2a/XXXL"
+    },
+    {
+      "file": "photo-2.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/14185024/2a00000193b07a10ca61ecc2e16e23f1700c/XXXL"
+    }
+  ],
+  "logo": "https://avatars.mds.yandex.net/get-altay/12595784/2a0000018ee719a9bcd8bf1ec00e8309052e/S",
+  "notes": "Only confirmed Yandex Maps facts. No unverified prices or review quotations. Original My Ryadom and first batch unchanged."
+}
